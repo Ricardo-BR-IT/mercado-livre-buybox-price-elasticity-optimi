@@ -1,0 +1,31 @@
+{
+  "slug": "mercado-livre-buybox-price-elasticity-optimi",
+  "name": "Mercado Livre Buybox Price Elasticity Optimizer",
+  "platform": "apify",
+  "niche": "Apify Store • E-commerce Intelligence",
+  "pitch_summary": "Automates real-time Buybox win-probability analysis by correlating competitor price fluctuations against your current logistics costs and shipping subsidies. It calculates the exact price floor required to maintain profitability while maximizing conversion velocity.",
+  "price_display": "$49/mo",
+  "actions": [
+    "calculate_buybox_price_floor",
+    "monitor_competitor_price_velocity",
+    "generate_margin_impact_report"
+  ],
+  "sample_payload": {
+    "product_sku": "ML-99283-X",
+    "target_margin_percentage": 18.5,
+    "shipping_cost_fixed": 12.4,
+    "competitor_tracking_list": [
+      "seller_a_id",
+      "seller_b_id"
+    ],
+    "enable_auto_adjustment": true,
+    "currency_code": "BRL"
+  },
+  "scopes": [
+    "api:read:products",
+    "api:write:prices",
+    "api:read:orders",
+    "api:read:shipping"
+  ],
+  "payment_url": "https://buy.stripe.com/5kQ7sNdAt2hQ2pSbAn9N005"
+}
